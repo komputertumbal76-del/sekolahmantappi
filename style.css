@@ -1,0 +1,128 @@
+body {
+	background: linear-gradient(to right, #ff9a9e, #fad0c4);
+	font-family: 'Segoe UI', sans-serif;
+	margin: 0;
+	padding: 0;
+	color: #333;
+}
+
+h1 {
+	font-family: 'Pacifico', cursive;
+	font-size: 72px;
+	color: #fff;
+	text-shadow: 2px 2px 8px rgba(0, 0, 0, 0.4);
+	text-align: center;
+	margin-top: 50px;
+}
+
+p {
+	font-family: 'Courier New', monospace;
+	font-size: 24px;
+	color: #222;
+	text-align: center;
+	padding: 20px;
+	background-color: rgba(255, 255, 255, 0.7);
+	margin: 40px auto;
+	width: 80%;
+	border-radius: 10px;
+	box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+ul {
+	display: flex;
+	justify-content: center;
+	list-style: none;
+	gap: 60px;
+	padding: 40px;
+	margin: 20px auto;
+	background-color: rgba(255, 255, 255, 0.5);
+	border-radius: 12px;
+	width: fit-content;
+	box-shadow: 0 8px 16px rgba(0, 0, 0, 0.2);
+}
+
+ul li {
+	font-size: 24px;
+	padding: 10px 20px;
+	background-color: #fff;
+	border-radius: 8px;
+	transition: transform 0.3s ease, background-color 0.3s ease;
+	cursor: pointer;
+}
+
+ul li:hover {
+	transform: scale(1.1);
+	background-color: #ffe4e1;
+}
+/* Header dengan logo dan judul */
+.header {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    margin-top: 30px;
+}
+
+/* Gaya logo */
+.logo {
+    margin-bottom: 10px;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Container untuk gambar murid */
+.murid-container {
+    text-align: center;
+    margin: 40px 0;
+}
+/* Tabel fasilitas */
+.fasilitas-table {
+    width: 90%;
+    margin: 40px auto;
+    border-collapse: collapse;
+    text-align: center;
+    background-color: rgba(255, 255, 255, 0.8);
+    box-shadow: 0 6px 12px rgba(0, 0, 0, 0.2);
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.fasilitas-table th, .fasilitas-table td {
+    padding: 20px;
+    border: 1px solid #ccc;
+}
+
+.fasilitas-table img {
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.3);
+    object-fit: cover;
+}
+/* Heading kedua (h2) */
+h2 {
+    text-align: center;
+    font-size: 36px;
+    margin-top: 40px;
+    color: #444;
+    text-shadow: 1px 1px 3px rgba(0, 0, 0, 0.1);
+}
+
+/* Ordered list (ol) */
+ol {
+    width: 80%;
+    margin: 30px auto;
+    padding-left: 40px;
+    font-size: 20px;
+    color: #333;
+    line-height: 1.6;
+}
+
+/* Paragraph */
+p {
+    width: 80%;
+    margin: 20px auto;
+    text-align: justify;
+    font-size: 20px;
+    background-color: rgba(255,255,255,0.7);
+    padding: 15px;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
